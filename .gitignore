@@ -1,0 +1,12 @@
+# Dart / Flutter build & tooling artifacts
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+pubspec.lock
+
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/

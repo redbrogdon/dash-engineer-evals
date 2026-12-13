@@ -1,0 +1,11 @@
+# Dash Engineer Sample Apps
+
+A collection of small standalone Flutter applications used for automated tooling and workflow checks.
+
+## Apps
+
+- `apps/counter_clean` — Counter with configurable step size
+- `apps/notes_board` — Pin-and-filter notes board
+- `apps/shop_quick` — Mini catalog and cart viewer
+- `apps/field_sync` — Field report sync status client
+- `apps/budget_tracker` — Expense and remaining budget tracker
