@@ -9,3 +9,4 @@ A collection of small standalone Flutter applications used for automated tooling
 - `apps/shop_quick` — Mini catalog and cart viewer
 - `apps/field_sync` — Field report sync status client
 - `apps/budget_tracker` — Expense and remaining budget tracker
+- `apps/habit_pulse` — Multi-screen habit tracker with routing and stats
