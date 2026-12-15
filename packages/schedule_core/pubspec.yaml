@@ -1,0 +1,9 @@
+name: schedule_core
+description: Pure-Dart scheduling and restock cadence utilities for household apps.
+version: 0.2.0
+
+environment:
+  sdk: ^3.5.0
+
+dev_dependencies:
+  test: ^1.25.0
